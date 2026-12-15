@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-12-15T17:51:05.065Z",
+  "building": null,
+  "lastFailed": null,
+  "builds": [
+    {
+      "id": "441b311a-085f-45b0-9e82-853180d5276a",
+      "version": "1.0.0",
+      "code": 1,
+      "date": "2026-12-15T17:43:05.638Z",
+      "url": "https://expo.dev/artifacts/eas/mvyzeX_Z7cP-yJZyLgh-tlOd1kaSpXVxCTVQScnBxGA.apk",
+      "notes": [
+        "Primeira versão: trilha com 17 lições, afinador, troca de acordes e toca junto",
+        "Minhas músicas separada pelo que você já consegue tocar",
+        "Descobrir músicas com o professor e botão Baixar cifra",
+        "Colar cifra direto da área de transferência"
+      ]
+    }
+  ]
+}
