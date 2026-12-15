@@ -491,7 +491,7 @@ footer{padding:36px max(5vw,16px);color:var(--muted);font-size:14px;display:flex
       $('notes').append(el('li', 'Assim que o primeiro build terminar, o link aparece aqui.'));
       return;
     }
-    const label = `${latest.version} (${latest.code})`;
+    const label = latest.version;
     for (const a of [$('dl'), $('navDl')]) { a.href = latest.url; a.removeAttribute('aria-disabled'); }
     $('dlTxt').textContent = 'Baixar o app';
     $('dlSub').textContent = `Versão ${label} · ${fmtDate(latest.date)}`;
@@ -502,9 +502,9 @@ footer{padding:36px max(5vw,16px);color:var(--muted);font-size:14px;display:flex
     (latest.notes && latest.notes.length ? latest.notes : ['Melhorias e correções.']).forEach((n) => $('notes').append(el('li', n)));
     builds.forEach((b, i) => {
       const a = el('a'); a.href = b.url;
-      a.append(el('span', `${b.version} (${b.code})`));
+      a.append(el('span', `Versão ${b.version}`));
       if (i === 0) a.append(el('span', 'atual', 'cur'));
-      a.append(el('small', fmtDate(b.date)));
+      a.append(el('small', `${fmtDate(b.date)} · build ${b.code}`));
       $('hist').append(a);
     });
     $('foot').textContent = `Página atualizada em ${fmt(data.updatedAt)}`;

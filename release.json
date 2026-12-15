@@ -1,6 +1,8 @@
 {
-  "updatedAt": "2026-12-15T17:51:05.065Z",
-  "building": null,
+  "updatedAt": "2026-12-15T18:03:59.899Z",
+  "building": {
+    "since": "2026-12-15T18:03:57.205Z"
+  },
   "lastFailed": null,
   "builds": [
     {
