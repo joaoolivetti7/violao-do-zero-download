@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-15T18:03:59.899Z",
-  "building": {
-    "since": "2026-12-15T18:03:57.205Z"
-  },
+  "updatedAt": "2026-12-15T23:15:43.422Z",
+  "building": null,
   "lastFailed": null,
   "builds": [
+    {
+      "id": "6d0921ca-eeff-46ca-9140-d68cf6275978",
+      "version": "1.0.1",
+      "code": 3,
+      "date": "2026-12-15T18:30:00.207Z",
+      "url": "https://expo.dev/artifacts/eas/FQUAg2058qle6lSixFi19YWGS0pj7bdP6-8wAloLZJU.apk",
+      "notes": [
+        "Ícone novo: palheta âmbar com diagrama de acorde, também no Android 13+ com ícones temáticos",
+        "Tela de abertura com a palheta maior"
+      ]
+    },
     {
       "id": "441b311a-085f-45b0-9e82-853180d5276a",
       "version": "1.0.0",
